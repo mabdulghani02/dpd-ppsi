@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visi & Misi - PPSI Kabupaten Sumedang</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ppsi: {
+                            base: '#0f172a',
+                            card: '#1e293b',
+                            accent: '#10b981',
+                            accentDark: '#059669',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-gray-200">
+
+    <nav class="fixed top-0 w-full z-50 py-4 px-4 md:px-12 bg-black/95 backdrop-blur-sm border-b border-gray-800">
+        <div class="container mx-auto flex justify-between items-center">
+
+            <a href="index.html" class="flex items-center gap-3 group relative z-50">
+                <div class="text-ppsi-accent">
+                    <img src="images/logo.png" alt="PPSI Logo"
+                        class="w-10 h-10 md:w-14 md:h-14 object-contain transition-all duration-300 group-hover:scale-110">
+                </div>
+                <div class="leading-tight">
+                    <h1
+                        class="font-bold text-white tracking-wide md:tracking-widest text-lg md:text-[27px] group-hover:text-ppsi-accent transition-colors">
+                        PPSI</h1>
+                    <p class="text-[10px] md:text-[15px] text-ppsi-accent uppercase">Kabupaten Sumedang</p>
+                </div>
+            </a>
+
+            <div class="hamburger md:hidden flex flex-col gap-1 cursor-pointer z-[100000] relative p-2">
+                <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+                <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+                <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+            </div>
+
+            <div id="desktop-menu" class="hidden md:flex gap-8 text-lg font-bold text-gray-300">
+                <a href="index.html" class="hover:text-ppsi-accent transition">Beranda</a>
+                <a href="halberita.html" class="hover:text-ppsi-accent transition">Berita</a>
+                <a href="paguron.html" class="hover:text-ppsi-accent transition">Data Paguron</a>
+                <a href="komunitas.html" class="hover:text-ppsi-accent transition">Komunitas</a>
+                <a href="sejarah.html" class="hover:text-ppsi-accent transition">Tentang</a>
+            </div>
+
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 md:px-12 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto text-center">
+            <div class="inline-block mb-4">
+                <i class="fa-solid fa-bullseye text-ppsi-accent text-4xl"></i>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-4">
+                <span class="text-ppsi-accent">VISI</span> & <span class="text-ppsi-accent">MISI</span>
+            </h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-sm md:text-base">
+                Menjadi wadah persatuan yang kuat dalam melestarikan dan mengembangkan pencak silat di Kabupaten
+                Sumedang.
+            </p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="py-16 px-4 md:px-12 bg-black">
+        <div class="container mx-auto max-w-4xl">
+
+            <!-- Visi -->
+            <div class="bg-gray-800/50 p-8 md:p-12 rounded-xl border border-gray-800 mb-8">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-16 h-16 flex items-center justify-center rounded-full bg-ppsi-accent">
+                        <i class="fa-solid fa-eye text-white text-2xl"></i>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-white">Visi</h2>
+                </div>
+                <p class="text-gray-300 leading-relaxed text-lg mb-4">
+                    Menjadi organisasi pencak silat yang unggul, terdepan, dan terpercaya dalam melestarikan,
+                    mengembangkan, dan memajukan pencak silat sebagai warisan budaya bangsa Indonesia di Kabupaten
+                    Sumedang.
+                </p>
+                <p class="text-gray-300 leading-relaxed">
+                    PPSI Kabupaten Sumedang bercita-cita menjadi wadah persatuan yang kuat bagi seluruh paguron pencak
+                    silat, menciptakan generasi pendekar yang berkarakter luhur, berprestasi, dan mampu mengharumkan
+                    nama daerah di tingkat nasional maupun internasional.
+                </p>
+            </div>
+
+            <!-- Misi -->
+            <div class="bg-gray-800/50 p-8 md:p-12 rounded-xl border border-gray-800 mb-8">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-16 h-16 flex items-center justify-center rounded-full bg-ppsi-accent">
+                        <i class="fa-solid fa-list-check text-white text-2xl"></i>
+                    </div>
+                    <h2 class="text-2xl md:text-3xl font-bold text-white">Misi</h2>
+                </div>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-ppsi-accent flex-shrink-0 mt-1">
+                            <span class="text-white font-bold text-sm">1</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg mb-2">Melestarikan Budaya Pencak Silat</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                Menjaga dan melestarikan warisan budaya pencak silat sebagai identitas bangsa Indonesia
+                                melalui berbagai kegiatan dan program yang berkelanjutan.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-ppsi-accent flex-shrink-0 mt-1">
+                            <span class="text-white font-bold text-sm">2</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg mb-2">Mempererat Persaudaraan</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                Membangun dan mempererat tali persaudaraan antar paguron dan pendekar di seluruh
+                                Kabupaten Sumedang dalam semangat kebersamaan dan gotong royong.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-ppsi-accent flex-shrink-0 mt-1">
+                            <span class="text-white font-bold text-sm">3</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg mb-2">Mengembangkan Kemampuan</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                Mengembangkan kemampuan teknis dan mental para pendekar melalui pelatihan, workshop, dan
+                                kompetisi yang berkualitas dan berstandar nasional.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-ppsi-accent flex-shrink-0 mt-1">
+                            <span class="text-white font-bold text-sm">4</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg mb-2">Mencetak Generasi Berprestasi</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                Mencetak generasi muda yang berprestasi di berbagai kompetisi pencak silat, baik tingkat
+                                daerah, nasional, maupun internasional.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-ppsi-accent flex-shrink-0 mt-1">
+                            <span class="text-white font-bold text-sm">5</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg mb-2">Menanamkan Nilai-Nilai Luhur</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                Menanamkan nilai-nilai luhur budaya bangsa seperti disiplin, hormat, kebijaksanaan, dan
+                                budi pekerti dalam setiap kegiatan pencak silat.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="w-8 h-8 flex items-center justify-center rounded-full bg-ppsi-accent flex-shrink-0 mt-1">
+                            <span class="text-white font-bold text-sm">6</span>
+                        </div>
+                        <div>
+                            <h3 class="text-white font-semibold text-lg mb-2">Membangun Jaringan Kerjasama</h3>
+                            <p class="text-gray-300 leading-relaxed">
+                                Membangun jaringan kerjasama dengan berbagai pihak, baik pemerintah, swasta, maupun
+                                organisasi pencak silat lainnya untuk kemajuan bersama.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nilai-Nilai -->
+            <div class="bg-gray-800/50 p-8 md:p-12 rounded-xl border border-gray-800 mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-6 flex items-center gap-3">
+                    <span class="w-1 h-8 bg-ppsi-accent"></span>
+                    Nilai-Nilai Organisasi
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <h3 class="text-ppsi-accent font-bold text-lg mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-heart"></i>
+                            Integritas
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Menjunjung tinggi kejujuran, keadilan, dan tanggung jawab dalam setiap tindakan dan
+                            keputusan.
+                        </p>
+                    </div>
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <h3 class="text-ppsi-accent font-bold text-lg mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-users"></i>
+                            Kebersamaan
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Menjalin kerja sama yang harmonis dan saling mendukung dalam mencapai tujuan bersama.
+                        </p>
+                    </div>
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <h3 class="text-ppsi-accent font-bold text-lg mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-star"></i>
+                            Keunggulan
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Berkomitmen untuk terus meningkatkan kualitas dan mencapai standar terbaik dalam setiap
+                            kegiatan.
+                        </p>
+                    </div>
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <h3 class="text-ppsi-accent font-bold text-lg mb-3 flex items-center gap-2">
+                            <i class="fa-solid fa-seedling"></i>
+                            Inovasi
+                        </h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Terus berinovasi dan beradaptasi dengan perkembangan zaman tanpa meninggalkan nilai-nilai
+                            tradisional.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back Button -->
+            <div class="text-center mt-12">
+                <a href="index.html"
+                    class="inline-flex items-center bg-ppsi-accent hover:bg-ppsi-accentDark text-white px-8 py-3 rounded-full font-semibold text-sm transition">
+                    <i class="fa-solid fa-arrow-left mr-2"></i>
+                    Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 pt-16 pb-8 px-4 md:px-12 text-sm">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="text-ppsi-accent text-xl"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div>
+                        <h4 class="font-bold text-white text-xs">PPSI</h4>
+                        <p class="text-[10px] text-ppsi-accent uppercase">Kabupaten Sumedang</p>
+                    </div>
+                </div>
+                <p class="text-gray-500 text-xs leading-relaxed">
+                    Melestarikan budaya pencak silat. Menghasilkan bibit bangsa Indonesia yang luhur dan bermartabat.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-4">Tautan Cepat</h4>
+                <ul class="space-y-2 text-gray-500">
+                    <li><a href="index.html" class="hover:text-ppsi-accent transition">Beranda</a></li>
+                    <li><a href="sejarah.html" class="hover:text-ppsi-accent transition">Sejarah</a></li>
+                    <li><a href="komunitas.html" class="hover:text-ppsi-accent transition">Komunitas</a></li>
+                    <li><a href="prestasi.html" class="hover:text-ppsi-accent transition">Prestasi</a></li>
+                </ul>
+            </div>
+            <div class="hidden md:block"></div>
+            <div>
+                <h4 class="font-bold text-white mb-4">Kontak</h4>
+                <p class="text-gray-500 mb-2">Sekretariat PPSI Kab. Sumedang</p>
+                <p class="text-gray-500 mb-2">Dsn. Lebak Maja Kaler Rt 01 Rw 14 Desa Kutamandiri</p>
+                <p class="text-gray-500 mb-4">Sumedang, Jawa Barat</p>
+                <a href="mailto:info@ppsi-sumedang.org"
+                    class="text-ppsi-accent hover:underline">info@ppsi-sumedang.org</a>
+            </div>
+        </div>
+        <div class="container mx-auto text-center border-t border-gray-900 pt-8">
+            <p class="text-gray-600 text-xs">&copy; 2025 Persatuan Pencak Silat Indonesia - Kabupaten Sumedang. All
+                rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

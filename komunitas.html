@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas PPSI - PPSI Kabupaten Sumedang</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ppsi: {
+                            base: '#0f172a',
+                            card: '#1e293b',
+                            accent: '#10b981',
+                            accentDark: '#059669',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-black text-gray-200">
+
+    <nav class="fixed top-0 w-full z-50 py-4 px-4 md:px-12 bg-black/95 backdrop-blur-sm border-b border-gray-800">
+        <div class="container mx-auto flex justify-between items-center">
+            
+            <a href="index.html" class="flex items-center gap-3 group relative z-50">
+                <div class="text-ppsi-accent"> 
+                    <img src="images/logo.png" alt="PPSI Logo" class="w-10 h-10 md:w-14 md:h-14 object-contain transition-all duration-300 group-hover:scale-110">
+                </div>
+                <div class="leading-tight">
+                    <h1 class="font-bold text-white tracking-wide md:tracking-widest text-lg md:text-[27px] group-hover:text-ppsi-accent transition-colors">PPSI</h1>
+                    <p class="text-[10px] md:text-[15px] text-ppsi-accent uppercase">Kabupaten Sumedang</p>
+                </div>
+            </a>
+
+            <div class="hamburger md:hidden flex flex-col gap-1 cursor-pointer z-[100000] relative p-2">
+                <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+                <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+                <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+            </div>
+
+            <div id="desktop-menu" class="hidden md:flex gap-8 text-lg font-bold text-gray-300">
+                <a href="index.html" class="hover:text-ppsi-accent transition">Beranda</a>
+                <a href="halberita.html" class="hover:text-ppsi-accent transition">Berita</a>
+                <a href="paguron.html" class="hover:text-ppsi-accent transition">Data Paguron</a>
+                <a href="komunitas.html" class="hover:text-ppsi-accent transition">Komunitas</a>
+                <a href="sejarah.html" class="hover:text-ppsi-accent transition">Tentang</a>
+            </div>
+
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 md:px-12 bg-gradient-to-b from-gray-900 to-black">
+        <div class="container mx-auto text-center">
+            <div class="inline-block mb-4">
+                <i class="fa-solid fa-users text-ppsi-accent text-4xl"></i>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-black text-white mb-4">
+                <span class="text-ppsi-accent">KOMUNITAS</span> PPSI
+            </h1>
+            <p class="text-gray-400 max-w-2xl mx-auto text-sm md:text-base">
+                Wadah silaturahmi bagi ratusan paguron dan ribuan pendekar di Kabupaten Sumedang.
+            </p>
+        </div>
+    </section>
+
+    <!-- Content Section -->
+    <section class="py-16 px-4 md:px-12 bg-black">
+        <div class="container mx-auto max-w-4xl">
+            
+            <!-- Tentang Komunitas -->
+            <div class="bg-gray-800/50 p-8 md:p-12 rounded-xl border border-gray-800 mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-6 flex items-center gap-3">
+                    <span class="w-1 h-8 bg-ppsi-accent"></span>
+                    Tentang Komunitas PPSI
+                </h2>
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    PPSI Kabupaten Sumedang merupakan wadah persatuan bagi seluruh paguron pencak silat yang ada di wilayah Kabupaten Sumedang. Komunitas ini didirikan dengan tujuan untuk mempererat tali silaturahmi antar pendekar, mengkoordinasikan kegiatan bersama, dan melestarikan budaya pencak silat.
+                </p>
+                <p class="text-gray-300 leading-relaxed mb-4">
+                    Saat ini, PPSI Kabupaten Sumedang telah menghimpun ratusan paguron dengan ribuan anggota aktif yang tersebar di seluruh wilayah kabupaten. Setiap paguron memiliki karakteristik dan keunikan tersendiri, namun tetap bersatu dalam semangat persaudaraan dan pelestarian budaya.
+                </p>
+            </div>
+
+            <!-- Kegiatan Komunitas -->
+            <div class="bg-gray-800/50 p-8 md:p-12 rounded-xl border border-gray-800 mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-6 flex items-center gap-3">
+                    <span class="w-1 h-8 bg-ppsi-accent"></span>
+                    Kegiatan Komunitas
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-ppsi-accent mb-4">
+                            <i class="fa-solid fa-handshake text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-lg mb-2">Silaturahmi Paguron</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Acara rutin yang diadakan untuk mempererat hubungan antar paguron dan pendekar.
+                        </p>
+                    </div>
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-ppsi-accent mb-4">
+                            <i class="fa-solid fa-graduation-cap text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-lg mb-2">Pelatihan Bersama</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Program pelatihan yang diikuti oleh seluruh anggota untuk meningkatkan kemampuan.
+                        </p>
+                    </div>
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-ppsi-accent mb-4">
+                            <i class="fa-solid fa-trophy text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-lg mb-2">Kejuaraan Internal</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Kompetisi antar paguron untuk mengasah kemampuan dan mempererat persaudaraan.
+                        </p>
+                    </div>
+                    <div class="bg-gray-900/50 p-6 rounded-lg">
+                        <div class="w-12 h-12 flex items-center justify-center rounded-lg bg-ppsi-accent mb-4">
+                            <i class="fa-solid fa-calendar-days text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-white font-bold text-lg mb-2">Acara Budaya</h3>
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Pagelaran dan festival budaya untuk memperkenalkan pencak silat kepada masyarakat.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Keanggotaan -->
+            <div class="bg-gray-800/50 p-8 md:p-12 rounded-xl border border-gray-800 mb-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-6 flex items-center gap-3">
+                    <span class="w-1 h-8 bg-ppsi-accent"></span>
+                    Keanggotaan
+                </h2>
+                <p class="text-gray-300 leading-relaxed mb-6">
+                    Setiap paguron pencak silat di Kabupaten Sumedang dapat bergabung menjadi anggota PPSI. Keanggotaan memberikan berbagai manfaat, termasuk:
+                </p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4">
+                        <i class="fa-solid fa-check-circle text-ppsi-accent text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-white font-semibold mb-1">Akses ke Kegiatan Bersama</h4>
+                            <p class="text-gray-400 text-sm">Ikut serta dalam berbagai kegiatan yang diadakan oleh PPSI.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa-solid fa-check-circle text-ppsi-accent text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-white font-semibold mb-1">Pelatihan dan Pengembangan</h4>
+                            <p class="text-gray-400 text-sm">Mendapatkan kesempatan untuk mengikuti pelatihan dan workshop.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa-solid fa-check-circle text-ppsi-accent text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-white font-semibold mb-1">Jaringan dan Dukungan</h4>
+                            <p class="text-gray-400 text-sm">Membangun jaringan dengan paguron lain dan mendapatkan dukungan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Back Button -->
+            <div class="text-center mt-12">
+                <a href="index.html" class="inline-flex items-center bg-ppsi-accent hover:bg-ppsi-accentDark text-white px-8 py-3 rounded-full font-semibold text-sm transition">
+                    <i class="fa-solid fa-arrow-left mr-2"></i>
+                    Kembali ke Beranda
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 pt-16 pb-8 px-4 md:px-12 text-sm">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="text-ppsi-accent text-xl"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div>
+                        <h4 class="font-bold text-white text-xs">PPSI</h4>
+                        <p class="text-[10px] text-ppsi-accent uppercase">Kabupaten Sumedang</p>
+                    </div>
+                </div>
+                <p class="text-gray-500 text-xs leading-relaxed">
+                    Melestarikan budaya pencak silat. Menghasilkan bibit bangsa Indonesia yang luhur dan bermartabat.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-4">Tautan Cepat</h4>
+                <ul class="space-y-2 text-gray-500">
+                    <li><a href="index.html" class="hover:text-ppsi-accent transition">Beranda</a></li>
+                    <li><a href="sejarah.html" class="hover:text-ppsi-accent transition">Sejarah</a></li>
+                    <li><a href="komunitas.html" class="hover:text-ppsi-accent transition">Komunitas</a></li>
+                    <li><a href="prestasi.html" class="hover:text-ppsi-accent transition">Prestasi</a></li>
+                </ul>
+            </div>
+            <div class="hidden md:block"></div>
+            <div>
+                <h4 class="font-bold text-white mb-4">Kontak</h4>
+                <p class="text-gray-500 mb-2">Sekretariat PPSI Kab. Sumedang</p>
+                <p class="text-gray-500 mb-2">Dsn. Lebak Maja Kaler Rt 01 Rw 14 Desa Kutamandiri</p>
+                <p class="text-gray-500 mb-4">Sumedang, Jawa Barat</p>
+                <a href="mailto:info@ppsi-sumedang.org" class="text-ppsi-accent hover:underline">info@ppsi-sumedang.org</a>
+            </div>
+        </div>
+        <div class="container mx-auto text-center border-t border-gray-900 pt-8">
+            <p class="text-gray-600 text-xs">&copy; 2025 Persatuan Pencak Silat Indonesia - Kabupaten Sumedang. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

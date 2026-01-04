@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PPSI - Persatuan Pencak Silat Indonesia</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ppsi: {
+                            base: '#0f172a', // Dark blue/black background
+                            card: '#1e293b', // Slightly lighter for cards
+                            accent: '#10b981', // Emerald green
+                            accentDark: '#059669',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('images/bg.png');
+            background-size: cover;
+            background-position: top;
+        }
+    </style>
+</head>
+<body class="bg-black text-gray-200 overflow-x-hidden antialiased">
+
+    <nav class="fixed top-0 w-full z-50 py-2 px-4 md:px-12 bg-black/95 backdrop-blur-sm">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="text-ppsi-accent"> <img 
+                    src="images/logo.png" 
+                    alt="PPSI Logo" 
+                    class="w-10 h-10 md:w-14 md:h-14 transition-all duration-300">
+                </div>
+                <div class="leading-tight">
+                <h1 class="font-bold text-white tracking-wide md:tracking-widest text-lg md:text-[27px]">PPSI</h1>
+                <p class="text-[10px] md:text-[15px] text-ppsi-accent uppercase">Kabupaten Sumedang</p>
+                </div>
+            </div>
+            <div class="hamburger md:hidden flex flex-col gap-1 cursor-pointer z-[1000001]">
+    <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+    <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+    <span class="w-8 h-1 bg-ppsi-accent rounded transition-all duration-300"></span>
+</div>
+            <div id="desktop-menu" class="hidden md:flex gap-8 text-lg font-bold text-gray-300">
+                <a href="index.html" class="hover:text-ppsi-accent transition">Beranda</a>
+                <a href="halberita.html" class="hover:text-ppsi-accent transition">Berita</a>
+                <a href="paguron.html" class="hover:text-ppsi-accent transition">Data Paguron</a>
+                <a href="komunitas.html" class="hover:text-ppsi-accent transition">Komunitas</a>
+                <a href="sejarah.html" class="hover:text-ppsi-accent transition">Tentang</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg h-screen min-h-[600px] flex items-center justify-center text-center px-4 relative">
+        <div class="container mx-auto mt-16">
+            <h3 class="text-ppsi-accent text-xl md:text-3xl tracking-widest md:tracking-[0.3em] font-bold mb-8 uppercase">Persatuan Pencak Silat Indonesia</h3>
+            
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-6 leading-tight">
+                BUDI <span class="text-ppsi-accent">BAKTI</span><br>SAKTI
+            </h1>
+            
+            <p class="text-gray-400 max-w-xl mx-auto mb-10 text-sm md:text-base">
+                Melestarikan budaya bangsa, mempererat persaudaraan, dan menjunjung tinggi nilai-nilai luhur pencak silat.
+            </p>
+            
+            <div class="flex justify-center gap-4">
+                <a href="visi-misi.html" class="bg-ppsi-accent hover:bg-ppsi-accentDark text-white px-8 py-3 rounded-full font-semibold text-sm transition">VISI & MISI</a>
+                <a href="program.html" class="border border-ppsi-accent text-ppsi-accent hover:bg-ppsi-accent hover:text-white px-8 py-3 rounded-full font-semibold text-sm transition">PROGRAM</a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-black to-transparent"></div>
+    </header>
+
+    <section id="berita" class="py-12 px-4 md:px-12 bg-black">
+        <div class="container mx-auto">
+            <p class="text-ppsi-accent text-xs font-bold uppercase mb-1">Informasi Terkini</p>
+            <h2 class="text-3xl font-bold text-white mb-12">Berita & <span class="text-ppsi-accent">Kegiatan</span></h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Berita 1 -->
+                <article class="news-card bg-gray-800/50 rounded-xl overflow-hidden border border-gray-800 hover:border-ppsi-accent transition-all group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Berita PPSI" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <i class="fa-solid fa-calendar text-ppsi-accent"></i>
+                            <span>15 Desember 2024</span>
+                            <span class="text-gray-600">|</span>
+                            <i class="fa-solid fa-user text-ppsi-accent"></i>
+                            <span>Admin PPSI</span>
+                        </div>
+                        <h3 class="text-white font-bold text-lg mb-2 group-hover:text-ppsi-accent transition">
+                            Kejuaraan Pencak Silat Tingkat Kabupaten Sumedang 2024
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4 line-clamp-3">
+                            PPSI Kabupaten Sumedang menggelar kejuaraan pencak silat tahunan yang diikuti oleh ratusan atlet dari berbagai paguron di seluruh kabupaten.
+                        </p>
+                        <a href="halberita.html#beritasatu" class="inline-flex items-center text-ppsi-accent text-sm font-semibold hover:text-white transition">
+                            Baca Selengkapnya <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Berita 2 -->
+                <article class="news-card bg-gray-800/50 rounded-xl overflow-hidden border border-gray-800 hover:border-ppsi-accent transition-all group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Berita PPSI" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-ppsi-accent text-white text-xs font-bold px-3 py-1 rounded-full">
+                            Berita
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <i class="fa-solid fa-calendar text-ppsi-accent"></i>
+                            <span>10 Desember 2024</span>
+                            <span class="text-gray-600">|</span>
+                            <i class="fa-solid fa-user text-ppsi-accent"></i>
+                            <span>Admin PPSI</span>
+                        </div>
+                        <h3 class="text-white font-bold text-lg mb-2 group-hover:text-ppsi-accent transition">
+                            Workshop Teknik Dasar Pencak Silat untuk Pemula
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4 line-clamp-3">
+                            PPSI mengadakan workshop khusus untuk pemula yang ingin mempelajari teknik dasar pencak silat dengan instruktur berpengalaman.
+                        </p>
+                        <a href="halberita.html#beritadua" class="inline-flex items-center text-ppsi-accent text-sm font-semibold hover:text-white transition">
+                            Baca Selengkapnya <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Berita 3 -->
+                <article class="news-card bg-gray-800/50 rounded-xl overflow-hidden border border-gray-800 hover:border-ppsi-accent transition-all group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1601985705806-5b9ab3f0a478?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             alt="Berita PPSI" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 left-4 bg-ppsi-accent text-white text-xs font-bold px-3 py-1 rounded-full">
+                            Prestasi
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 text-xs text-gray-400 mb-3">
+                            <i class="fa-solid fa-calendar text-ppsi-accent"></i>
+                            <span>5 Desember 2024</span>
+                            <span class="text-gray-600">|</span>
+                            <i class="fa-solid fa-user text-ppsi-accent"></i>
+                            <span>Admin PPSI</span>
+                        </div>
+                        <h3 class="text-white font-bold text-lg mb-2 group-hover:text-ppsi-accent transition">
+                            Atlet PPSI Sumedang Raih Medali Emas di Kejuaraan Nasional
+                        </h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-4 line-clamp-3">
+                            Prestasi membanggakan! Atlet dari PPSI Kabupaten Sumedang berhasil meraih medali emas dalam kejuaraan pencak silat tingkat nasional.
+                        </p>
+                        <a href="halberita.html#beritatiga" class="inline-flex items-center text-ppsi-accent text-sm font-semibold hover:text-white transition">
+                            Baca Selengkapnya <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Tombol Lihat Semua Berita -->
+            <div class="text-center mt-12">
+                <a href="halberita.html" class="inline-flex items-center bg-ppsi-accent hover:bg-ppsi-accentDark text-white px-8 py-3 rounded-full font-semibold text-sm transition transform hover:scale-105">
+                    Lihat Semua Berita <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4 md:px-12 bg-gray-900">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <a href="sejarah.html" class="bg-gray-800/50 p-8 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer block">
+                <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-gray-700 text-ppsi-accent mb-6 group-hover:bg-ppsi-accent group-hover:text-white transition">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+                <h3 class="text-white font-bold text-lg mb-3">Sejarah</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Warisan budaya tak benda yang patut diakui dunia, berakar kuat dari leluhur bangsa Indonesia.
+                </p>
+                <div class="mt-4 flex items-center text-ppsi-accent text-sm font-semibold group-hover:text-white transition">
+                    Pelajari Lebih Lanjut <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                </div>
+            </a>
+
+            <a href="komunitas.html" class="bg-gray-800/50 p-8 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer block">
+                <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-gray-700 text-ppsi-accent mb-6 group-hover:bg-ppsi-accent group-hover:text-white transition">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <h3 class="text-white font-bold text-lg mb-3">Komunitas</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Wadah silaturahmi bagi ratusan paguron dan ribuan pendekar di Kabupaten Sumedang.
+                </p>
+                <div class="mt-4 flex items-center text-ppsi-accent text-sm font-semibold group-hover:text-white transition">
+                    Pelajari Lebih Lanjut <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                </div>
+            </a>
+
+            <a href="prestasi.html" class="bg-gray-800/50 p-8 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer block">
+                <div class="w-10 h-10 flex items-center justify-center rounded-lg bg-gray-700 text-ppsi-accent mb-6 group-hover:bg-ppsi-accent group-hover:text-white transition">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <h3 class="text-white font-bold text-lg mb-3">Prestasi</h3>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Mencetak generasi muda berprestasi yang mengharumkan nama daerah di kancah nasional.
+                </p>
+                <div class="mt-4 flex items-center text-ppsi-accent text-sm font-semibold group-hover:text-white transition">
+                    Pelajari Lebih Lanjut <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="py-20 px-4 md:px-12 bg-black">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            
+            <div class="rounded-2xl overflow-hidden shadow-2xl shadow-ppsi-accent/10">
+                <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?ixlib=rb-4.0.3&auto=format&fit=crop&w=1472&q=80" alt="Silat Beach" class="w-full h-auto grayscale hover:grayscale-0 transition duration-700">
+            </div>
+
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-2">Membangun Karakter Melalui</h2>
+                <h2 class="text-3xl md:text-4xl font-bold text-ppsi-accent mb-6">Pencak Silat</h2>
+                
+                <p class="text-gray-400 mb-6 leading-relaxed">
+                    PPSI Kabupaten Sumedang berkomitmen untuk tidak hanya mengajarkan teknik bela diri, tetapi juga menanamkan nilai-nilai luhur budaya bangsa. Kami percaya bahwa pendekar sejati bukan hanya kuat secara fisik, tetapi juga memiliki ketahanan budi pekerti.
+                </p>
+                <div class="h-px w-48 bg-gray-700 mt-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Struktur Kepengurusan -->
+    <section class="py-20 px-4 md:px-12 bg-gray-900">
+        <div class="container mx-auto">
+            <!-- Header -->
+            <div class="flex items-center justify-between mb-12">
+                <div>
+                    <p class="text-ppsi-accent text-xs font-bold uppercase mb-2">DPD PPSI</p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-white flex items-center gap-3">
+                        <span class="w-1 h-10 bg-ppsi-accent"></span>
+                        STRUKTUR KEPENGURUSAN
+                    </h2>
+                </div>
+            </div>
+
+            <!-- DEWAN KEHORMATAN -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-white mb-8 text-center uppercase tracking-wider">DEWAN KEHORMATAN</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Pelindung -->
+                    <div class="structure-card dewan-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition text-center group cursor-pointer overflow-hidden">
+                        <div class="p-6 dewan-header">
+                            <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center rounded-full bg-gray-700 group-hover:bg-ppsi-accent transition">
+                                <i class="fa-solid fa-shield-halved text-ppsi-accent group-hover:text-white text-2xl transition"></i>
+                            </div>
+                            <h4 class="text-white font-bold text-lg mb-2">Pelindung</h4>
+                            <i class="fa-solid fa-chevron-down dewan-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform text-xs"></i>
+                        </div>
+                        <div class="dewan-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Dewan</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Bpk. Bupati Sumedang</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Wakil Bupati Sumedang</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pembina -->
+                    <div class="structure-card dewan-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition text-center group cursor-pointer overflow-hidden">
+                        <div class="p-6 dewan-header">
+                            <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center rounded-full bg-gray-700 group-hover:bg-ppsi-accent transition">
+                                <i class="fa-solid fa-user-tie text-ppsi-accent group-hover:text-white text-2xl transition"></i>
+                            </div>
+                            <h4 class="text-white font-bold text-lg mb-2">Pembina</h4>
+                            <i class="fa-solid fa-chevron-down dewan-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform text-xs"></i>
+                        </div>
+                        <div class="dewan-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Dewan</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Tokoh Masyarakat 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Tokoh Masyarakat 2</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Tokoh Masyarakat 3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dewan Pendekar -->
+                    <div class="structure-card dewan-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition text-center group cursor-pointer overflow-hidden">
+                        <div class="p-6 dewan-header">
+                            <div class="w-16 h-16 mx-auto mb-4 flex items-center justify-center rounded-full bg-gray-700 group-hover:bg-ppsi-accent transition">
+                                <i class="fa-solid fa-star text-ppsi-accent group-hover:text-white text-2xl transition"></i>
+                            </div>
+                            <h4 class="text-white font-bold text-lg mb-2">Dewan Pendekar</h4>
+                            <i class="fa-solid fa-chevron-down dewan-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform text-xs"></i>
+                        </div>
+                        <div class="dewan-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Dewan</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Abah Sepuh</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Pendekar Utama 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Pendekar Utama 2</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PENGURUS HARIAN -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-white mb-8 text-center uppercase tracking-wider">PENGURUS HARIAN</h3>
+                
+                <!-- Ketua -->
+                <div class="max-w-md mx-auto mb-8">
+                    <div class="structure-card bg-gray-800/50 p-8 rounded-xl border-2 border-ppsi-accent text-center group hover:shadow-lg hover:shadow-ppsi-accent/20 transition">
+                        <div class="w-24 h-24 mx-auto mb-4 flex items-center justify-center rounded-full bg-ppsi-accent">
+                            <span class="text-white font-bold text-sm">Ketua</span>
+                        </div>
+                        <div class="bg-ppsi-accent h-1 w-full mb-4"></div>
+                        <h4 class="text-white font-bold text-xl mb-2 uppercase">KETUA DPD PPSI</h4>
+                        <p class="text-white font-bold text-2xl mb-2">Bpk. Apit Suheri</p>
+                        <p class="text-gray-400 text-sm">Periode 2025-2030</p>
+                    </div>
+                </div>
+
+                <!-- Sekretaris & Bendahara -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                    <!-- Sekretaris -->
+                    <div class="structure-card bg-gray-800/50 p-6 rounded-xl border border-gray-800 hover:border-ppsi-accent transition text-center group">
+                        <div class="w-20 h-20 mx-auto mb-4 flex items-center justify-center rounded-full bg-ppsi-accent">
+                            <span class="text-white font-bold text-xs">Sekretaris</span>
+                        </div>
+                        <div class="bg-ppsi-accent h-1 w-full mb-4"></div>
+                        <h4 class="text-white font-bold text-lg mb-2">Sekretaris</h4>
+                        <p class="text-white font-bold text-xl">Subhan Nulkarim</p>
+                    </div>
+
+                    <!-- Bendahara -->
+                    <div class="structure-card bg-gray-800/50 p-6 rounded-xl border border-gray-800 hover:border-ppsi-accent transition text-center group">
+                        <div class="w-20 h-20 mx-auto mb-4 flex items-center justify-center rounded-full bg-ppsi-accent">
+                            <span class="text-white font-bold text-xs">Bendahara</span>
+                        </div>
+                        <div class="bg-ppsi-accent h-1 w-full mb-4"></div>
+                        <h4 class="text-white font-bold text-lg mb-2">Bendahara</h4>
+                        <p class="text-white font-bold text-xl">Dany Haryadi</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEKSI BIDANG -->
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-8 text-center uppercase tracking-wider">SEKSI BIDANG</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Bidang 01 -->
+                    <div class="structure-card seksi-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer overflow-hidden">
+                        <div class="p-6 seksi-header">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 flex items-center justify-center rounded-full bg-ppsi-accent text-white font-bold flex-shrink-0">
+                                    01
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-white font-bold text-lg mb-1">Bidang OKK</h4>
+                                    <p class="text-gray-400 text-sm">Koord: Nama Koord</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-down seksi-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="seksi-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Bidang</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 2</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bidang 02 -->
+                    <div class="structure-card seksi-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer overflow-hidden">
+                        <div class="p-6 seksi-header">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 flex items-center justify-center rounded-full bg-ppsi-accent text-white font-bold flex-shrink-0">
+                                    02
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-white font-bold text-lg mb-1">Bidang Diklat</h4>
+                                    <p class="text-gray-400 text-sm">Koord: Nama Koord</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-down seksi-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="seksi-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Bidang</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 2</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bidang 03 -->
+                    <div class="structure-card seksi-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer overflow-hidden">
+                        <div class="p-6 seksi-header">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 flex items-center justify-center rounded-full bg-ppsi-accent text-white font-bold flex-shrink-0">
+                                    03
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-white font-bold text-lg mb-1">Pagelaran & Pasanggiri</h4>
+                                    <p class="text-gray-400 text-sm">Koord: Nama Koord</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-down seksi-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="seksi-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Bidang</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 2</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bidang 04 -->
+                    <div class="structure-card seksi-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer overflow-hidden">
+                        <div class="p-6 seksi-header">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 flex items-center justify-center rounded-full bg-ppsi-accent text-white font-bold flex-shrink-0">
+                                    04
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-white font-bold text-lg mb-1">Bidang Umum</h4>
+                                    <p class="text-gray-400 text-sm">Koord: Nama Koord</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-down seksi-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="seksi-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Bidang</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 2</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bidang 05 -->
+                    <div class="structure-card seksi-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer overflow-hidden">
+                        <div class="p-6 seksi-header">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 flex items-center justify-center rounded-full bg-ppsi-accent text-white font-bold flex-shrink-0">
+                                    05
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-white font-bold text-lg mb-1">Bidang Kesejahteraan</h4>
+                                    <p class="text-gray-400 text-sm">Koord: Nama Koord</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-down seksi-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="seksi-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Bidang</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 2</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bidang 06 -->
+                    <div class="structure-card seksi-card bg-gray-800/50 rounded-xl border border-gray-800 hover:border-ppsi-accent transition group cursor-pointer overflow-hidden">
+                        <div class="p-6 seksi-header">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 flex items-center justify-center rounded-full bg-ppsi-accent text-white font-bold flex-shrink-0">
+                                    06
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-white font-bold text-lg mb-1">Publikasi & Dokumentasi</h4>
+                                    <p class="text-gray-400 text-sm">Koord: Nama Koord</p>
+                                </div>
+                                <i class="fa-solid fa-chevron-down seksi-arrow text-gray-400 group-hover:text-ppsi-accent transition-transform"></i>
+                            </div>
+                        </div>
+                        <div class="seksi-content hidden">
+                            <div class="px-6 pb-6 border-t border-gray-700 pt-4">
+                                <h5 class="text-ppsi-accent font-bold text-sm mb-3 uppercase">Anggota Bidang</h5>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 1</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 2</span>
+                                    </div>
+                                    <div class="flex items-center gap-3 text-gray-300 text-sm">
+                                        <i class="fa-solid fa-circle text-ppsi-accent text-xs"></i>
+                                        <span>Nama Anggota 3</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-4 bg-gray-900 text-center">
+        <div class="container mx-auto">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">Bergabunglah Bersama Kami</h2>
+            <p class="text-gray-400 text-sm max-w-lg mx-auto mb-8">
+                Temukan paguron terdekat, asah kemampuan bela diri, dan jadilah bagian dari keluarga besar pelestari budaya luhur.
+            </p>
+            <a href="#" class="bg-white text-black hover:bg-gray-200 px-8 py-3 rounded font-bold text-sm transition">
+                Cari Paguron
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-black border-t border-gray-800 pt-16 pb-8 px-4 md:px-12 text-sm">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+            
+            <div class="col-span-1 md:col-span-1">
+                <div class="flex items-center gap-2 mb-4">
+                    <div class="text-ppsi-accent text-xl"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div>
+                        <h4 class="font-bold text-white text-xs">PPSI</h4>
+                        <p class="text-[10px] text-ppsi-accent uppercase">Kabupaten Sumedang</p>
+                    </div>
+                </div>
+                <p class="text-gray-500 text-xs leading-relaxed">
+                    Melestarikan budaya pencak silat. Menghasilkan bibit bangsa Indonesia yang luhur dan bermartabat.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="font-bold text-white mb-4">Tautan Cepat</h4>
+                <ul class="space-y-2 text-gray-500">
+                    <li><a href="#" class="hover:text-ppsi-accent transition">Beranda</a></li>
+                    <li><a href="#" class="hover:text-ppsi-accent transition">Keanggotaan</a></li>
+                    <li><a href="#" class="hover:text-ppsi-accent transition">Struktur Organisasi</a></li>
+                </ul>
+            </div>
+
+             <div class="hidden md:block"></div>
+
+            <div>
+                <h4 class="font-bold text-white mb-4">Kontak</h4>
+                <p class="text-gray-500 mb-2">Sekretariat PPSI Kab. Sumedang</p>
+                <p class="text-gray-500 mb-2">Dsn. Lebak Maja Kaler Rt 01 Rw 14 Desa Kutamandiri</p>
+                <p class="text-gray-500 mb-4">Sumedang, Jawa Barat</p>
+                <a href="mailto:info@ppsi-sumedang.org" class="text-ppsi-accent hover:underline">info@ppsi-sumedang.org</a>
+            </div>
+        </div>
+        
+        <div class="container mx-auto text-center border-t border-gray-900 pt-8">
+            <p class="text-gray-600 text-xs">&copy; 2025 Persatuan Pencak Silat Indonesia - Kabupaten Sumedang. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

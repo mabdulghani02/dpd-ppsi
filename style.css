@@ -1,0 +1,281 @@
+/* Custom CSS untuk PPSI Website - FIXED Z-INDEX (X BUTTON VISIBLE) */
+
+/* =========================================
+   1. PAGE TRANSITION
+   ========================================= */
+body {
+    opacity: 0;
+    transition: opacity 0.3s cubic-bezier(0.3, 0, 0.2, 1);
+    padding-top: 0;
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+    position: relative;
+    scroll-behavior: smooth;
+}
+
+body.loaded {
+    opacity: 1;
+}
+
+/* =========================================
+   2. NAVBAR STYLE (PERBAIKAN UTAMA DISINI)
+   ========================================= */
+nav {
+    transition: all 0.4s ease;
+    /* Pastikan Navbar selalu di atas elemen lain */
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    z-index: 100001 !important; /* LEBIH TINGGI dari menu mobile */
+}
+
+nav.scrolled {
+    background: rgba(0, 0, 0, 0.98) !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+}
+
+/* Pastikan Hamburger selalu bisa diklik */
+.hamburger {
+    position: relative;
+    z-index: 100002 !important; /* Paling atas */
+}
+
+/* =========================================
+   3. MOBILE MENU SYSTEM
+   ========================================= */
+
+/* Default: Sembunyi di Laptop */
+.mobile-menu { display: none !important; }
+.mobile-menu-overlay { display: none; }
+
+/* Mode HP */
+@media (max-width: 768px) {
+   .mobile-menu {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important; /* Susun dari atas */
+        position: fixed !important;
+        top: 0 !important;
+        right: -100% !important; 
+        left: auto !important;
+        width: 65% !important; /* Lebar diperkecil sedikit biar proporsional */
+        height: 100vh !important;
+        background: #000000 !important;
+        
+        /* SETTING POSISI ITEM */
+        z-index: 100000 !important; 
+        padding-top: 1000px !important; /* Jarak dari atas (Pas di bawah tombol X) */
+        padding-left: 0 !important;    /* Reset padding kiri */
+        padding-right: 0 !important;   /* Reset padding kanan */
+        
+        transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1) !important;
+        box-shadow: -10px 0 40px rgba(0,0,0,0.8);
+    }
+
+    .mobile-menu.active { right: 0 !important; }
+
+    .mobile-menu-overlay {
+        display: block !important;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.8);
+        z-index: 99998; /* Di bawah menu mobile */
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.4s ease;
+        backdrop-filter: blur(3px);
+    }
+
+    .mobile-menu-overlay.active { opacity: 1; visibility: visible; }
+}
+
+/* HAMBURGER ANIMATION */
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 6px); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
+
+/* ANIMASI SCROLL ELEMENT */
+.fade-in-left { opacity: 0; transform: translateX(-30px); transition: all 1s ease; }
+.fade-in-right { opacity: 0; transform: translateX(30px); transition: all 1s ease; }
+.visible { opacity: 1; transform: translateX(0); }
+
+/* HERO & CARD STYLES */
+.hero-bg { background-size: cover; background-position: center; }
+.news-card:hover { transform: translateY(-5px); transition: transform 0.3s ease; }
+
+/* =========================================
+   4. KARTU STRUKTUR (EXPANDABLE)
+   ========================================= */
+.structure-card, .seksi-card, .dewan-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.seksi-card:hover, .dewan-card:hover {
+    border-color: #10b981;
+    background-color: rgba(31, 41, 55, 0.8);
+}
+.seksi-header, .dewan-header {
+    display: flex; align-items: center; justify-content: space-between;
+}
+.seksi-arrow, .dewan-arrow { transition: transform 0.3s ease; }
+.seksi-content, .dewan-content {
+    max-height: 0; overflow: hidden;
+    transition: max-height 0.5s cubic-bezier(0, 1, 0, 1), opacity 0.3s ease;
+    opacity: 0;
+}
+.seksi-card.expanded, .dewan-card.expanded {
+    border-color: #10b981;
+    background-color: rgba(31, 41, 55, 1);
+}
+.seksi-card.expanded .seksi-arrow, .dewan-card.expanded .dewan-arrow {
+    transform: rotate(180deg); color: #10b981;
+}
+.hidden { display: none; }
+
+/* =========================================
+   5. BACK TO TOP BUTTON
+   ========================================= */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #10b981;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    display: flex; justify-content: center; align-items: center; font-size: 1.2rem;
+}
+.back-to-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+.back-to-top:hover { background-color: #059669; transform: translateY(-5px); }
+
+/* =========================================
+   EFEK GARIS BAWAH MENU (MELEBAR DARI TENGAH)
+   ========================================= */
+nav .hidden.md\:flex a {
+    position: relative;
+    display: inline-block;
+}
+
+nav .hidden.md\:flex a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    display: block;
+    margin-top: 1px;
+    background: #0e8a61;
+    transition: width 0.3s ease;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+nav .hidden.md\:flex a:hover::after {
+    width: 80%;
+}
+
+/* =========================================
+   ACTIVE MENU STATE (FIXED)
+   ========================================= */
+#desktop-menu a.nav-active {
+    color: #0e8a61 !important;
+    opacity: 1 !important;
+}
+
+#desktop-menu a.nav-active::after {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    content: '';
+    position: absolute;
+    height: 2px;
+    display: block;
+    margin-top: 1px;
+    background: #0e8a61;
+    width: 80%; 
+    left: 0;
+    transform: none;
+}
+
+/* =========================================
+   FIX POSISI DEWAN PENDEKAR (CSS ONLY)
+   ========================================= */
+
+/* 1. Atur ulang container Header */
+.dewan-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important; /* Paksa mulai dari kiri */
+}
+
+/* 2. Perbaiki Wrapper Ikon (Div pertama di dalam header) */
+.dewan-header > div:first-child {
+    margin-left: 0 !important;   /* Matikan mx-auto (tengah) */
+    margin-right: 15px !important; /* Beri jarak antara ikon dan teks */
+    margin-bottom: 0 !important; /* Matikan jarak bawah (mb-4) */
+    flex-shrink: 0; /* Agar ikon tidak gepeng */
+}
+
+/* 3. Perbaiki Teks Judul (h4) */
+.dewan-header h4 {
+    margin-bottom: 0 !important; /* Matikan jarak bawah (mb-2) */
+    text-align: left !important; /* Pastikan teks rata kiri */
+}
+
+/* 4. Dorong Panah ke Kanan Mentok */
+.dewan-arrow {
+    margin-left: auto !important; /* Trik Flexbox: elemen ini akan didorong ke paling kanan */
+}
+
+/* =========================================
+   FIX POSISI PANAH (UNTUK DEWAN & SEKSI BIDANG)
+   ========================================= */
+
+/* 1. Atur Header Kartu (Berlaku untuk Dewan & Seksi) */
+.dewan-header, 
+.seksi-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important; /* Paksa mulai dari kiri */
+    width: 100%;
+}
+
+/* 2. DORONG PANAH KE KANAN MENTOK */
+.dewan-arrow, 
+.seksi-arrow {
+    margin-left: auto !important; /* KUNCI UTAMA: Dorong ke ujung kanan */
+}
+
+/* 3. Perbaiki Posisi Ikon & Teks di Sebelah Kiri */
+/* Menargetkan Div pembungkus ikon & teks (elemen pertama) */
+.dewan-header > div:first-child, 
+.seksi-header > div:first-child {
+    margin-left: 0 !important;      /* Hapus posisi tengah */
+    margin-right: 15px !important;  /* Beri jarak antara Ikon & Teks */
+    margin-bottom: 0 !important;
+    flex-shrink: 0;                 /* Jaga ikon agar tidak gepeng */
+    display: flex;                  /* Pastikan ikon & teks sejajar */
+    align-items: center;
+    gap: 15px;                      /* Jarak aman tambahan */
+}
+
+/* 4. Reset Margin Teks Judul */
+.dewan-header h4, 
+.seksi-header h4 {
+    margin-bottom: 0 !important;
+    text-align: left !important;
+}
